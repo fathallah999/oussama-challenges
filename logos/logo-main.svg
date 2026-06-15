@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Main logo: OUSSAMA BIBEURSE - premium shield emblem with athlete silhouette -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" aria-labelledby="title desc" role="img">
+  <title id="title">OUSSAMA BIBEURSE - Logo</title>
+  <desc id="desc">Premium fitness brand logo: shield emblem, athlete silhouette, gold & dark-blue palette. Contact: +4917676482420</desc>
+  <defs>
+    <linearGradient id="goldGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffd66b"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#071726"/>
+      <stop offset="100%" stop-color="#0A2540"/>
+    </linearGradient>
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="8" stdDeviation="22" flood-color="#031325" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Shield emblem -->
+  <g transform="translate(80,40)">
+    <g filter="url(#softShadow)">
+      <path d="M240 0 L420 0 C520 0 520 130 420 200 L240 300 L60 200 C-40 130 -40 0 60 0 Z" fill="url(#blueGrad)" stroke="rgba(212,175,55,0.14)" stroke-width="6"/>
+    </g>
+
+    <!-- inner gold accent -->
+    <path d="M240 18 L394 18 C478 18 478 120 394 174 L240 262 L86 174 C2 120 2 18 86 18 Z" fill="none" stroke="url(#goldGrad)" stroke-width="6" opacity="0.95"/>
+
+    <!-- dynamic athlete silhouette (stylized path) -->
+    <path d="M160 150 C180 110 220 70 270 80 C300 86 330 110 330 140 C330 170 300 200 270 210 C240 220 210 210 190 190 C170 170 150 160 160 150 Z" fill="#00C853" opacity="0.98" transform="translate(60,20) scale(0.9)"/>
+
+    <!-- health element: heart + leaf integrated on left -->
+    <g transform="translate(110,190) scale(0.9)">
+      <path d="M28 2 C20 -2 8 1 4 10 C-2 22 16 36 28 44 C40 36 58 22 52 10 C48 1 36 -2 28 2 Z" fill="url(#goldGrad)"/>
+        <path d="M60 2 C72 10 78 30 64 40 C64 40 48 26 40 18 C48 10 56 6 60 2 Z" fill="#ffffff" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- Text block -->
+  <g transform="translate(520,120)">
+    <text x="0" y="0" font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="800" font-size="48" fill="url(#goldGrad)">OUSSAMA BIBEURSE</text>
+    <text x="0" y="52" font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="600" font-size="18" fill="#1E293B" opacity="0.95">Sport • Santé • Motivation</text>
+    <text x="0" y="96" font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="600" font-size="16" fill="#1E293B" opacity="0.9">+4917676482420</text>
+  </g>
+
+  <!-- subtle decorative lines -->
+  <g opacity="0.06" transform="translate(520,180)">
+    <rect x="0" y="26" width="460" height="2" fill="#ffffff"/>
+  </g>
+</svg>

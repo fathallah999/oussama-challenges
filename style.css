@@ -1,0 +1,165 @@
+:root{
+  --primary:#0A2540; /* Deep Navy Blue */
+  --gold:#D4AF37; /* Luxury Gold */
+  --accent-green:#00C853; /* Energy Green */
+  --bg:#F8FAFC; /* light background */
+  --text:#1E293B; /* primary text */
+  --glass: rgba(255,255,255,0.6);
+  --glass-strong: rgba(255,255,255,0.8);
+  --muted: rgba(30,41,59,0.7);
+  --accent1: linear-gradient(135deg,#07182a 0%, #0A2540 60%);
+}
+
+*{box-sizing:border-box}
+.html{font-family: Cairo, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; scroll-behavior:smooth}
+html{scroll-behavior:smooth}
+html[lang="de"]{font-family: Poppins, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+body{margin:0;background:var(--bg);color:var(--text);min-height:100vh}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* Loader */
+#loader{position:fixed;inset:0;background:linear-gradient(180deg,#021022,rgba(2,10,30,0.6));display:flex;align-items:center;justify-content:center;z-index:9999}
+.loader-inner{display:flex;flex-direction:column;align-items:center;gap:18px}
+.loader .logo{font-weight:700;font-size:20px;color:var(--gold)}
+.spinner{width:48px;height:48px;border-radius:50%;border:4px solid rgba(255,255,255,0.08);border-top-color:var(--gold);animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Nav */
+.nav-wrap{backdrop-filter: blur(8px);background:rgba(255,255,255,0.55);position:sticky;top:12px;z-index:1000;border-bottom:1px solid rgba(30,41,59,0.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:800;color:var(--primary);text-decoration:none}
+.brand-line{font-size:12px;color:var(--muted);margin-right:10px}
+.nav-links{list-style:none;display:flex;gap:18px;margin:0;padding:0}
+.nav-links a{color:var(--text);text-decoration:none;padding:8px;border-radius:8px}
+.nav-links a:hover{color:var(--primary);background:rgba(10,37,64,0.04)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--muted);padding:6px 10px;border-radius:8px;cursor:pointer}
+.menu-toggle{display:none}
+
+/* Buttons */
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;color:inherit;border:0;cursor:pointer}
+.btn-primary{background:linear-gradient(90deg,var(--gold),#ffd66b);color:var(--primary);box-shadow:0 6px 18px rgba(212,175,55,0.12);font-weight:700}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.btn-cta{padding:12px 22px}
+.btn-large{padding:14px 26px;font-size:1.05rem}
+
+/* Hero */
+.hero{position:relative;padding:80px 0;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(circle at 20% 20%, rgba(212,175,55,0.08), transparent 10%), linear-gradient(135deg,#f0f6fa 0%, #e8f0f5 60%);filter:blur(40px);transform:scale(1.02);opacity:0.9}
+.hero-content{position:relative;z-index:2;text-align:center;padding:80px 20px}
+.title{font-size:48px;margin:0 0 14px;color:var(--primary)}
+.subtitle{font-size:18px;color:var(--muted);margin:0 0 18px}
+
+/* Sections */
+.section{padding:60px 0}
+.about p{max-width:900px;margin-top:12px;color:rgba(255,255,255,0.85)}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:20px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.5));padding:20px;border-radius:14px;backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(10,37,64,0.06);transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(10,37,64,0.08)}
+.card i{color:var(--gold);margin-bottom:12px}
+.card h3{margin:0 0 8px}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.glass-card{background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.5));padding:18px;border-radius:14px;backdrop-filter:blur(8px);box-shadow:0 8px 30px rgba(10,37,64,0.06)}
+
+.quote-card{padding:26px;text-align:center}
+blockquote{margin:0;color:var(--muted);font-size:18px}
+
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.stat-card{background:linear-gradient(180deg,rgba(255,255,255,0.6),transparent);padding:20px;border-radius:12px;text-align:center}
+.stat-number{font-size:28px;font-weight:700;color:var(--gold)}
+.stat-label{color:var(--muted);margin-top:8px}
+
+.cta{padding:60px 0;background:linear-gradient(180deg, rgba(250,250,252,0.6), rgba(245,247,250,0.6));}
+.cta-card{display:flex;flex-direction:column;align-items:center;gap:12px;padding:36px}
+.cta-sub{color:var(--muted);max-width:800px}
+.cta-actions{display:flex;gap:12px}
+
+/* Footer */
+.footer{padding:28px 0;background:transparent;margin-top:40px}
+.footer-grid{display:flex;align-items:center;justify-content:space-between}
+.socials a{color:var(--muted);margin-left:12px}
+
+/* Reveal animations */
+.reveal{opacity:0;transform:translateY(18px);transition:all .8s cubic-bezier(.2,.9,.2,1)}
+.reveal.show{opacity:1;transform:none}
+.reveal-card{opacity:0;transform:translateY(20px) scale(.98);transition:all .7s ease}
+.reveal-card.show{opacity:1;transform:translateY(0) scale(1)}
+
+/* Responsive */
+@media(max-width:980px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .menu-toggle{display:inline-block}
+}
+@media(max-width:600px){
+  .title{font-size:34px}
+  .cards{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr}
+  .footer-grid{flex-direction:column;gap:12px}
+}
+
+/* small helpers */
+.hidden{display:none}
+
+/* Champions Hall */
+.hall .muted{color:var(--muted);margin-bottom:18px}
+.champions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start;margin-top:20px}
+.shared-winners{text-align:center;margin-top:6px;margin-bottom:12px}
+.shared-title{font-size:20px;color:var(--gold);margin:0}
+.shared-desc{color:var(--muted);margin:6px 0 0}
+.card-premium{padding:22px;border-radius:16px;position:relative;overflow:hidden;backdrop-filter:blur(8px);box-shadow:0 12px 30px rgba(2,10,30,0.7);transition:transform .4s ease,box-shadow .4s ease}
+.card-premium .trophy-wrap{position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:8px}
+.card-premium .trophy{font-size:38px;color:var(--gold);text-shadow:0 6px 20px rgba(212,175,55,0.15)}
+.card-premium .shine{position:absolute;inset:0;pointer-events:none}
+.card-premium .rank{font-weight:700;color:var(--gold);margin-top:8px}
+.card-premium .name{margin:8px 0 6px;font-size:20px}
+.card-premium .desc{color:var(--muted)}
+
+.card-premium.first-place{background:linear-gradient(135deg, rgba(212,175,55,0.07), rgba(11,27,58,0.12));border:1px solid rgba(212,175,55,0.18)}
+.card-premium.second-place{background:linear-gradient(135deg, rgba(255,255,255,0.02), rgba(7,18,30,0.12));border:1px solid rgba(255,255,255,0.04)}
+.card-premium.current-champion{background:linear-gradient(135deg, rgba(11,27,58,0.18), rgba(3,12,25,0.22));border:1px solid rgba(212,175,55,0.08)}
+
+.card-premium:hover{transform:translateY(-10px);box-shadow:0 28px 60px rgba(2,10,30,0.75)}
+
+/* shine animation */
+.trophy-wrap .trophy{position:relative}
+.trophy-wrap .trophy::after{content:"";position:absolute;left:-30%;top:-30%;width:60%;height:60%;background:radial-gradient(circle at 30% 30%, rgba(255,255,255,0.9), rgba(255,255,255,0.2) 30%, transparent 40%);transform:rotate(25deg);opacity:0;transition:opacity .6s ease}
+.card-premium.show .trophy-wrap .trophy::after{animation:shine 1.6s ease-in-out 0s 1}
+@keyframes shine{0%{opacity:0;transform:translateX(-30%) rotate(25deg)}50%{opacity:1;transform:translateX(20%) rotate(25deg)}100%{opacity:0;transform:translateX(100%) rotate(25deg)}}
+
+/* Progress */
+.progress-area{margin-top:14px}
+.progress-label{font-size:13px;color:var(--muted);margin-bottom:8px}
+.progress-bar{width:100%;height:12px;background:rgba(255,255,255,0.04);border-radius:999px;overflow:hidden}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold),#ffd66b);box-shadow:0 6px 18px rgba(212,175,55,0.18);transition:width 1.6s cubic-bezier(.2,.9,.2,1)}
+
+/* Confetti */
+.confetti-root{position:fixed;inset:0;pointer-events:none;z-index:2000}
+.confetti{position:absolute;width:10px;height:16px;border-radius:2px;opacity:0;transform:translateY(-20px) rotate(0deg)}
+.confetti.drop{animation:confetti-fall 2s linear forwards}
+@keyframes confetti-fall{0%{opacity:1;transform:translateY(-10vh) rotate(0deg)}100%{opacity:1;transform:translateY(110vh) rotate(540deg)}}
+
+/* Responsive adjustments */
+@media(max-width:980px){
+  .champions-grid{grid-template-columns:1fr;}
+}
+
+/* WhatsApp Contact Section */
+.whatsapp-section{display:flex;align-items:center;justify-content:center;padding:48px 0}
+.whatsapp-card{background:linear-gradient(180deg,rgba(255,255,255,0.85),rgba(248,250,252,0.95));padding:28px;border-radius:16px;box-shadow:0 20px 50px rgba(10,37,64,0.06);text-align:center;max-width:720px;width:100%}
+.whatsapp-title{font-size:22px;color:var(--primary);font-weight:800;margin:0}
+.whatsapp-sub{color:var(--muted);margin:8px 0 18px}
+.whatsapp-btn{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(90deg,var(--accent-green),#00e676);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;box-shadow:0 12px 30px rgba(0,200,83,0.12);text-decoration:none}
+.whatsapp-btn .icon{background:rgba(255,255,255,0.12);padding:10px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.whatsapp-btn:hover{transform:translateY(-6px);box-shadow:0 28px 60px rgba(0,200,83,0.12)}
+.whatsapp-glow{position:relative}
+.whatsapp-glow::after{content:"";position:absolute;inset:-6px;border-radius:999px;background:radial-gradient(circle at 50% 50%, rgba(0,200,83,0.12), transparent 40%);filter:blur(10px);opacity:0;transition:opacity .35s ease}
+.whatsapp-btn:hover .whatsapp-glow::after,.whatsapp-btn:focus .whatsapp-glow::after{opacity:1}
+
+@keyframes pulse-glow{0%{box-shadow:0 0 0 0 rgba(0,200,83,0.12)}50%{box-shadow:0 0 30px 6px rgba(0,200,83,0.08)}100%{box-shadow:0 0 0 0 rgba(0,200,83,0.0)}}
+.whatsapp-btn.pulse{animation:pulse-glow 2.2s infinite}
+

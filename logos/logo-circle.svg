@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Circular version suitable for social avatars and stamps -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="OUSSAMA BIBEURSE circular logo">
+  <defs>
+    <radialGradient id="cGold" cx="30%" cy="20%">
+      <stop offset="0%" stop-color="#ffd66b"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </radialGradient>
+    <linearGradient id="cBlue" x1="0" x2="1">
+      <stop offset="0%" stop-color="#071726"/>
+      <stop offset="100%" stop-color="#0A2540"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="400" cy="400" r="390" fill="url(#cBlue)" />
+  <circle cx="400" cy="400" r="350" fill="rgba(255,255,255,0.02)" />
+
+  <!-- Shield emblem centered -->
+  <g transform="translate(220,160) scale(0.9)">
+    <path d="M240 0 L420 0 C520 0 520 130 420 200 L240 300 L60 200 C-40 130 -40 0 60 0 Z" fill="url(#cGold)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="6"/>
+    <path d="M160 150 C180 110 220 70 270 80 C300 86 330 110 330 140 C330 170 300 200 270 210 C240 220 210 210 190 190 C170 170 150 160 160 150 Z" fill="#00C853" transform="translate(60,20) scale(0.6)"/>
+  </g>
+
+  <!-- Ring Text -->
+  <text x="400" y="735" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">OUSSAMA BIBEURSE</text>
+</svg>
